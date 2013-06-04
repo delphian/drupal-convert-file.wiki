@@ -12,6 +12,8 @@ Compile ImageMagic with ghostscript enabled, otherwise you will not be able to c
 
 `brew install ImageMagic --with-ghostscript`
 
+After the above you should be able to execute `convert -list delegate` and see some entries for pdf.
+
 Install the PHP extension. End of install will display the location of imagick.so
 
 `pecl install imagick`
