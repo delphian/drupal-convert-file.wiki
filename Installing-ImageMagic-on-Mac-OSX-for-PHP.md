@@ -14,7 +14,7 @@ Configure php.ini to use imagick.
 
 `extension=imagick.so`
 
-Force MAMP to use system libraries. This may be helpful if you encounter errors such as `Symbol not found: __cg_jpeg_resync_to_restart`
+Force MAMP to use system libraries. This may be helpful if you encounter errors such as `Symbol not found: __cg_jpeg_resync_to_restart`. Comment out references to `DYLD_LIBRARY_PATH`. This can have unintended consequences!
 
 `vi /Applications/MAMP/Library/bin/envvars`
 
