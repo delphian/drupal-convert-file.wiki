@@ -1,3 +1,9 @@
+### Recommended Installation ###
+
+http://cactuslab.com/imagemagick/
+
+### Manual Installation ###
+
 Ghostscript is going to be doing the actual conversion for ImageMagick
 
 `brew install ghostscript`
