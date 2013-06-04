@@ -1,7 +1,23 @@
+Ghostscript is going to be doing the actual conversion for ImageMagick
+
 `brew install ghostscript`
+
+Compile ImageMagic with ghostscript enabled, otherwise you will not be able to convert PDFs to images.
+
 `brew install ImageMagic --with-ghostscript`
+
+Install the PHP extension. End of install will display the location of imagick.so
+
 `pecl install imagick`
+
+Configure php.ini to use imagick. 
+
+`extension=imagick.so`
+
 Force MAMP to use system libraries. This may be helpful if you encounter errors such as `Symbol not found: __cg_jpeg_resync_to_restart`
+
 `vi /Applications/MAMP/Library/bin/envvars`
+
 Make sure Apache has access to ghostscript. Only if `convert` runs fine from the command line but fails under php.
+
 `ln -s /usr/local/bin/gs /usr/bin/gs`
