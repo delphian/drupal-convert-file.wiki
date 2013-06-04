@@ -18,6 +18,6 @@ Force MAMP to use system libraries. This may be helpful if you encounter errors 
 
 `vi /Applications/MAMP/Library/bin/envvars`
 
-Make sure Apache has access to ghostscript. Only if `convert` runs fine from the command line but fails under php.
+Make sure Apache has access to ghostscript. Only if `convert` runs fine from the command line but fails under php. (http://stackoverflow.com/questions/588918/imagemagick-imagick-convert-pdf-to-jpg-using-native-php-api)
 
 `ln -s /usr/local/bin/gs /usr/bin/gs`
