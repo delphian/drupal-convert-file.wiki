@@ -1,16 +1,16 @@
 ### Manual Installation ###
 
-1.  Ghostscript is going to be doing the actual conversion for ImageMagick
+###### Install Ghostscript ######
+Ghostscript is going to be doing the actual conversion for ImageMagick
 
-`brew install ghostscript`
-
+1. `brew install ghostscript`
 > If there is a failure try running `brew update` and then the command again.
 
-2.  Compile ImageMagic with ghostscript enabled, otherwise you will not be able to convert PDFs to images.
+###### Compile ImageMagick ######
+ImageMagick must be compiled with ghostscript support to convert PDFs to images.
 
-`brew install ImageMagick --with-ghostscript`
-
-After the above you should be able to execute `convert -list delegate` and see some entries for pdf.
+1 `brew install ImageMagick --with-ghostscript`
+> After the above you should be able to execute `convert -list delegate` and see some entries for pdf.
 
 Install the PHP extension. End of install will display the location of imagick.so
 
