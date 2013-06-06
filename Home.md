@@ -28,7 +28,7 @@ Display (this file was uploaded as .txt, auto converted to .odt, then later via 
 
 ![Field formatter display](https://www.diigo.com/item/p/pqdbbaazbpqodbcsazbaoeprbb/6204c303d42fb1651508b3de6b129693)
 
-#### All file conversion is based on rules ####
+#### File conversion is based on rules ####
 
 While editing the reaction rule "CF Google Drive convert to PDF"
 
@@ -77,6 +77,6 @@ function convertfile_convert_file($file, $provider, $format, $extensions = NULL)
 }
 ```
 
-#### All file conversion done inside validators ####
+#### File conversion done inside validators ####
 
 Any failed conversion happening during an upload will fail the entire upload via validation form errors.
