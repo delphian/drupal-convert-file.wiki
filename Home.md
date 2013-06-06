@@ -8,6 +8,10 @@ Existing managed files can be converted while editing the containing node.
 
 #### Automatic conversion of uploaded files ####
 
+Manage fields page of a content type. Showing a new file field using the Convert File widget:
+
+![Manage fields configuration](https://www.diigo.com/item/p/pqdbbaazbpqodccopzbaoepsao/b650c4b14ed67c2ab231e89a1ebfffa0)
+
 #### Field formatters ####
 
 Display the current converted file, as well as all backups of previous versions.
