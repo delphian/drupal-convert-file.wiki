@@ -12,4 +12,4 @@ Please submit all questions or issues to the [Issue Queue](issues/new).
 
 #### Help ####
 
-* [Installing ImageMagick](wiki/Installing-ImageMagic-on-Mac-OSX-for-PHP-and-MAMP)
+* [Installing ImageMagick](wiki/Installing-ImageMagick-on-Mac-OSX-for-PHP-and-MAMP)
