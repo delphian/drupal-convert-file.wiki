@@ -1,3 +1,5 @@
 ### Existing files inline conversion ###
 
+Existing managed files can be converted while editing the containing node.
+
 ![Drupal convert file inline conversion form](https://www.diigo.com/item/p/pqdbbaazbpqodaodezbaoepqpb/2975bf5050c6e9cdecbe6db69d4b73dd)
