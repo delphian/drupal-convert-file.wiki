@@ -6,3 +6,8 @@ Existing managed files can be converted while editing the containing node.
 
 ### Automatic conversion of uploaded files ###
 
+### Field formatters ###
+
+Display the current converted file, as well as all backups of previous versions.
+
+![Field formatter display](https://www.diigo.com/item/p/pqdbbaazbpqodbcsazbaoeprbb/6204c303d42fb1651508b3de6b129693)
