@@ -36,9 +36,16 @@ Run the following to test for successful install. 1 should be printed if it find
 
 1. `php -r "print(class_exists('imagick'));"`
 
+###### Restart apache ######
+
+1. Restart apache through MAMP.
+
 ### Installation problems ###
 
-###### Symbol not found: __cg_jpeg_resync_to_restart ######
+###### PHP will not load extension or apache fails to start ######
+
+* `Symbol not found: __cg_jpeg_resync_to_restart`
+* `Incompatible library version: libMagickWand-Q16.7.dylib requires version 14.0.0 or later`
 
 Comment out references to `DYLD_LIBRARY_PATH` in MAMP's environment configuration. _This can have unintended consequences!_
 
