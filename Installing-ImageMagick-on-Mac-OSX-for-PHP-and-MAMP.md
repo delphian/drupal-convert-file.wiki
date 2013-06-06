@@ -8,7 +8,7 @@ If there is a failure try running `brew update` and then the command again.
 
 Compile ImageMagic with ghostscript enabled, otherwise you will not be able to convert PDFs to images.
 
-`brew install ImageMagic --with-ghostscript`
+`brew install ImageMagick --with-ghostscript`
 
 After the above you should be able to execute `convert -list delegate` and see some entries for pdf.
 
