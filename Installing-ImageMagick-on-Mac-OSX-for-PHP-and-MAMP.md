@@ -20,17 +20,19 @@ PHP will use ImageMagick through the extension imagick.so
 1. `pecl install imagick`. Record the location of imagick.so when this command is finished.
 2. Locate your php.ini file `php --ini | grep "Loaded Configuration File`.
 3. Locate your extension directory `cat /Applications/MAMP/bin/php/php5.3.6/conf/php.ini | grep extension_dir`
-4. Copy imagick.so into extension directory.
+4. Copy imagick.so into extension directory if its not already there (pecl may already have done it).
 
 > If you receive the error: `php_imagick.h:40:10: fatal error: 'php.h' file not found`
 > then please reference: [MAMP doesn’t ship with a bunch of the PHP sources](http://stackoverflow.com/questions/10717752/having-problems-while-try-to-install-oauth-with-pecl-in-mamp-on-mac-os-lion#11175197)
 
 ###### Configure PHP to use imagick.so extension ######
-Configure php.ini to use imagick. 
+Add this line into your php.ini file 
 
 `extension=imagick.so`
 
-Force MAMP to use system libraries. This may be helpful if you encounter errors such as `Symbol not found: __cg_jpeg_resync_to_restart`. Comment out references to `DYLD_LIBRARY_PATH`. This can have unintended consequences!
+###### Force MAMP to use system libraries ######
+
+Only if you encounter errors such as `Symbol not found: __cg_jpeg_resync_to_restart`. Comment out references to `DYLD_LIBRARY_PATH`. This can have unintended consequences!
 
 `vi /Applications/MAMP/Library/bin/envvars`
 
