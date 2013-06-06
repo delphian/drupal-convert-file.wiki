@@ -16,7 +16,8 @@ Install the PHP extension. End of install will display the location of imagick.s
 
 `pecl install imagick`
 
-> If you receive the error: php_imagick.h:40:10: fatal error: 'php.h' file not found
+> If you receive the error: `php_imagick.h:40:10: fatal error: 'php.h' file not found`
+> then please reference: [MAMP doesn’t ship with a bunch of the PHP sources](http://stackoverflow.com/questions/10717752/having-problems-while-try-to-install-oauth-with-pecl-in-mamp-on-mac-os-lion#11175197)
 
 Configure php.ini to use imagick. 
 
