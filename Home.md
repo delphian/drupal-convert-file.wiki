@@ -27,3 +27,7 @@ Configuration:
 Display (this file was uploaded as .txt, auto converted to .odt, then later via inline conversion form to .pdf):
 
 ![Field formatter display](https://www.diigo.com/item/p/pqdbbaazbpqodbcsazbaoeprbb/6204c303d42fb1651508b3de6b129693)
+
+#### All file conversion is based on rules ####
+
+![File conversion is based on rules](https://www.diigo.com/item/p/pqdbbaazbpqodecaezbaoeqacc/b76537c4a24da398d7ccb6af4524a488)
