@@ -10,8 +10,10 @@ Existing managed files can be converted while editing the containing node.
 
 Display the current converted file, as well as all backups of previous versions.
 
-Configuration: 
+Configuration:
+
 ![Field formatter configuration](https://www.diigo.com/item/p/pqdbbaazbpqodbepqzbaoeprce/09ccfa83e251458156b4549bfe006d57)
 
-Display: 
+Display:
+
 ![Field formatter display](https://www.diigo.com/item/p/pqdbbaazbpqodbcsazbaoeprbb/6204c303d42fb1651508b3de6b129693)
