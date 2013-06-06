@@ -1,12 +1,12 @@
 ### Manual Installation ###
 
-Ghostscript is going to be doing the actual conversion for ImageMagick
+1.  Ghostscript is going to be doing the actual conversion for ImageMagick
 
 `brew install ghostscript`
 
-If there is a failure try running `brew update` and then the command again.
+> If there is a failure try running `brew update` and then the command again.
 
-Compile ImageMagic with ghostscript enabled, otherwise you will not be able to convert PDFs to images.
+2.  Compile ImageMagic with ghostscript enabled, otherwise you will not be able to convert PDFs to images.
 
 `brew install ImageMagick --with-ghostscript`
 
