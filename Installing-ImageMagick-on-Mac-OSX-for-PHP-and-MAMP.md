@@ -53,6 +53,8 @@ Comment out references to `DYLD_LIBRARY_PATH` in MAMP's environment configuratio
 
 ###### convert works from command line but not from apache ######
 
+* `Postscript delegate failed`
+
 Make sure apache has access to ghostscript. See [gs not in apache's environment path](http://stackoverflow.com/questions/588918/imagemagick-imagick-convert-pdf-to-jpg-using-native-php-api#591466).
 
 1. `ln -s /usr/local/bin/gs /usr/bin/gs`
