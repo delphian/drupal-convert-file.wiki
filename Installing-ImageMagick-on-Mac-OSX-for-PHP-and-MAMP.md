@@ -19,7 +19,7 @@ PHP will use ImageMagick through the extension imagick.so
 
 1. `pecl install imagick`
 2. Copy the imagick.so file into MAMP's directory:
-  1. 'php --ini | grep "Loaded Configuration File"
+  1. `php --ini | grep "Loaded Configuration File`
   2. `cat /Applications/MAMP/bin/php/php5.3.6/conf/php.ini | grep extension_dir`
 
 > If you receive the error: `php_imagick.h:40:10: fatal error: 'php.h' file not found`
