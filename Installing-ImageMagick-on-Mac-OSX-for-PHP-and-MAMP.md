@@ -32,13 +32,16 @@ Add this line into your php.ini file
 
 ###### Force MAMP to use system libraries ######
 
-_Only if you encounter errors such as `Symbol not found: __cg_jpeg_resync_to_restart`_. Comment out references to `DYLD_LIBRARY_PATH`. This can have unintended consequences!
+_Only if you encounter errors such as `Symbol not found: __cg_jpeg_resync_to_restart`_.
+
+Comment out references to `DYLD_LIBRARY_PATH`. This can have unintended consequences!
 
 1. `vi /Applications/MAMP/Library/bin/envvars`
 
 ###### Ensure Apache has access to ghostscript ######
 
-_Only if `convert` runs fine from the command line but fails under php._ 
+_Only if `convert` runs fine from the command line but fails under php._
+
 (http://stackoverflow.com/questions/588918/imagemagick-imagick-convert-pdf-to-jpg-using-native-php-api)
 
 1. `ln -s /usr/local/bin/gs /usr/bin/gs`
