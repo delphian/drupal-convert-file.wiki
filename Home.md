@@ -12,6 +12,10 @@ Manage fields page of a content type. Showing a new file field using the Convert
 
 ![Manage fields configuration](https://www.diigo.com/item/p/pqdbbaazbpqodccopzbaoepsao/b650c4b14ed67c2ab231e89a1ebfffa0)
 
+Convert File widget exposes two new configuration elements to the field settings:
+
+![Convert File widget field settings](https://www.diigo.com/item/p/pqdbbaazbpqodcesczbaoepsdd/c82d0496edf85c8107661e84dc9f5811)
+
 #### Field formatters ####
 
 Display the current converted file, as well as all backups of previous versions.
