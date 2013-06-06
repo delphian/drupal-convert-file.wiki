@@ -16,6 +16,8 @@ Install the PHP extension. End of install will display the location of imagick.s
 
 `pecl install imagick`
 
+> If you receive the error: php_imagick.h:40:10: fatal error: 'php.h' file not found
+
 Configure php.ini to use imagick. 
 
 `extension=imagick.so`
