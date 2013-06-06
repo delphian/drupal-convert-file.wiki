@@ -1,4 +1,4 @@
-[Features](Features)
+#### [Features](Features) ####
 
 * [Inline conversion of existing files](Features#inline-conversion-of-existing-files)
 * [Automatic conversion of uploaded files](Features#automatic-conversion-of-uploaded-files)
