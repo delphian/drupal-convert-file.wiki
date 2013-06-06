@@ -30,4 +30,49 @@ Display (this file was uploaded as .txt, auto converted to .odt, then later via 
 
 #### All file conversion is based on rules ####
 
+While editing the reaction rule "CF Google Drive convert to PDF"
+
 ![File conversion is based on rules](https://www.diigo.com/item/p/pqdbbaazbpqodecaezbaoeqacc/b76537c4a24da398d7ccb6af4524a488)
+
+Though the reaction rule can be invoked with code
+
+```
+/**
+ * Programmatic wrapper for convertfile_validate_conversion().
+ *
+ * Call this function directly to perform a programmatically based conversion.
+ *
+ * @param int|stdClass $file
+ *   The FID or file object to convert. This object may be modified.
+ * @param string $provider
+ *   The machine name of the provider.
+ * @param string $format
+ *   The machine name of the format to convert to.
+ *
+ * @return bool
+ *   TRUE on successful conversion, FALSE otherwise. See watchdog for error
+ *   details.
+ */
+function convertfile_convert_file($file, $provider, $format, $extensions = NULL) {
+  $report = FALSE;
+
+  $file = (is_object($file)) ? $file : file_load($file);
+  if ($file) {
+    $instance = array(
+      'widget' => array(
+        'settings' => array(
+          'convertfile_provider' => $provider,
+          'convertfile_format' => $format,
+          'convertfile_extensions' => $extensions,
+        ),
+      ),
+    );
+    $result = convertfile_validate_conversion($file, $instance);
+    if (is_array($result) && empty($result)) {
+      $report = TRUE;
+    }
+  }
+
+  return $report;
+}
+```
