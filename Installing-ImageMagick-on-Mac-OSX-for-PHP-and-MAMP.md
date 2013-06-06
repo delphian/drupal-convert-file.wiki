@@ -30,18 +30,24 @@ Add this line into your php.ini file
 
 `extension=imagick.so`
 
-###### Force MAMP to use system libraries ######
+###### Test for success ######
 
-_Only if you encounter errors such as `Symbol not found: __cg_jpeg_resync_to_restart`_.
+Run the following to test for successful install. 1 should be printed if it finds the class.
 
-Comment out references to `DYLD_LIBRARY_PATH`. This can have unintended consequences!
+1. `php -r "print(class_exists('imagick'));"`
+
+
+### Installation problems ###
+
+###### `Symbol not found: __cg_jpeg_resync_to_restart` ######
+
+Comment out references to `DYLD_LIBRARY_PATH` in MAMP's environment configuration. _This can have unintended consequences!_
 
 1. `vi /Applications/MAMP/Library/bin/envvars`
 
-###### Ensure Apache has access to ghostscript ######
+###### convert works from command line but not from apache ######
 
-_Only if `convert` runs fine from the command line but fails under php._
-
+Make sure apache has access to ghostscript.
 (http://stackoverflow.com/questions/588918/imagemagick-imagick-convert-pdf-to-jpg-using-native-php-api)
 
 1. `ln -s /usr/local/bin/gs /usr/bin/gs`
