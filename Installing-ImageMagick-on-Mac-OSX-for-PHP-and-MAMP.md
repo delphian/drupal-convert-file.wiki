@@ -40,7 +40,7 @@ Run the following to test for successful install. 1 should be printed if it find
 
 1. Restart apache through MAMP.
 
-### Installation problems ###
+### Problems ###
 
 ###### PHP will not load extension or apache fails to start ######
 
@@ -58,3 +58,11 @@ Comment out references to `DYLD_LIBRARY_PATH` in MAMP's environment configuratio
 Make sure apache has access to ghostscript. See [gs not in apache's environment path](http://stackoverflow.com/questions/588918/imagemagick-imagick-convert-pdf-to-jpg-using-native-php-api#591466).
 
 1. `ln -s /usr/local/bin/gs /usr/bin/gs`
+
+###### Only the first page of a pdf is converted ######
+
+See http://www.imagemagick.org/discourse-server/viewtopic.php?f=3&t=18001
+
+1. `find / -name "delegates.xml" 2>/dev/null`
+2. `vi delegates.xml`
+3. Replace pngalpha with pnmraw
