@@ -76,3 +76,7 @@ function convertfile_convert_file($file, $provider, $format, $extensions = NULL)
   return $report;
 }
 ```
+
+#### All file conversion done inside validators ####
+
+Any failed conversion happening during an upload will fail the entire upload via validation form errors.
