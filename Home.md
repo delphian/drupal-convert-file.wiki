@@ -34,9 +34,9 @@ While editing the reaction rule "CF Google Drive convert to PDF"
 
 ![File conversion is based on rules](https://www.diigo.com/item/p/pqdbbaazbpqodecaezbaoeqacc/b76537c4a24da398d7ccb6af4524a488)
 
-Though the reaction rule can be invoked with code
+Though the reaction rule can be invoked by calling the following function `convertfile_convert_file()`
 
-```
+```php
 /**
  * Programmatic wrapper for convertfile_validate_conversion().
  *
