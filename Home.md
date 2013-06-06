@@ -5,3 +5,7 @@
 * [Custom field formatters](Features#field-formatters)
 * [File conversion based on rules](Features#file-conversion-is-based-on-rules)
 * [File conversion done inside validators](Features#file-conversion-done-inside-validators)
+
+#### Help ####
+
+* [Installing ImageMagick](Installing-ImageMagic-on-Mac-OSX-for-PHP-and-MAMP)
