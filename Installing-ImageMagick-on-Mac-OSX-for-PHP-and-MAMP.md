@@ -36,10 +36,9 @@ Run the following to test for successful install. 1 should be printed if it find
 
 1. `php -r "print(class_exists('imagick'));"`
 
-
 ### Installation problems ###
 
-###### `Symbol not found: __cg_jpeg_resync_to_restart` ######
+###### Symbol not found: __cg_jpeg_resync_to_restart ######
 
 Comment out references to `DYLD_LIBRARY_PATH` in MAMP's environment configuration. _This can have unintended consequences!_
 
