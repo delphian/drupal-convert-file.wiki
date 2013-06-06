@@ -46,7 +46,7 @@ Comment out references to `DYLD_LIBRARY_PATH` in MAMP's environment configuratio
 
 ###### convert works from command line but not from apache ######
 
-Make sure apache has access to ghostscript.
-(http://stackoverflow.com/questions/588918/imagemagick-imagick-convert-pdf-to-jpg-using-native-php-api)
+Make sure apache has access to ghostscript.  
+See (http://stackoverflow.com/questions/588918/imagemagick-imagick-convert-pdf-to-jpg-using-native-php-api)
 
 1. `ln -s /usr/local/bin/gs /usr/bin/gs`
