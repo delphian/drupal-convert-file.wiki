@@ -17,7 +17,10 @@ ImageMagick must be compiled with ghostscript support to convert PDFs to images.
 ###### Create PHP imagick.so extension ######
 PHP will use ImageMagick through the extension imagick.so
 
-`pecl install imagick`
+1. `pecl install imagick`
+2. Copy the imagick.so file into MAMP's directory:
+  1. 'php --ini | grep "Loaded Configuration File"
+  2. `cat /Applications/MAMP/bin/php/php5.3.6/conf/php.ini | grep extension_dir`
 
 > If you receive the error: `php_imagick.h:40:10: fatal error: 'php.h' file not found`
 > then please reference: [MAMP doesn’t ship with a bunch of the PHP sources](http://stackoverflow.com/questions/10717752/having-problems-while-try-to-install-oauth-with-pecl-in-mamp-on-mac-os-lion#11175197)
