@@ -15,7 +15,3 @@ Please submit all questions or issues to the [Issue Queue](issues/new).
 * [Convert File](wiki/Convert-File)
 * [Google Drive](wiki/Google-Drive)
 * [ImageMagick](wiki/ImageMagick)
-
-#### Help ####
-
-* [Installing ImageMagick on OSX for PHP and MAMP](wiki/Installing-ImageMagick-on-Mac-OSX-for-PHP-and-MAMP)
