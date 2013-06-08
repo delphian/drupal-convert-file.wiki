@@ -12,6 +12,6 @@ Please submit all questions or issues to the [Issue Queue](issues/new).
 
 #### Default Providers ####
 
-* [Convert File](wiki/Convert-File)
-* [Google Drive](wiki/Google-Drive)
-* [ImageMagick](wiki/ImageMagick)
+* [Convert File](wiki/Convert-File) _.gz_
+* [Google Drive](wiki/Google-Drive) _.docx .odt .pdf .txt_
+* [ImageMagick](wiki/ImageMagick) _.jpg .png .pdf_
