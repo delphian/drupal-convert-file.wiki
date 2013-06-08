@@ -1,3 +1,3 @@
 ### Installation ###
 
-[Mac OSX for PHP and MAMP](Installing-ImageMagic-on-Mac-OSX-for-PHP-and-MAMP)
+[Mac OSX for PHP and MAMP](Installing-ImageMagick-on-Mac-OSX-for-PHP-and-MAMP)
