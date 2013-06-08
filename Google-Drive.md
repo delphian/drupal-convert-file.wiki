@@ -1,6 +1,6 @@
 ### Installation ###
 
-This module must use a google application to access the Google Drive service. Google will then check which individual users have granted the google application access to their Google Drive. The application must first be created at google. After creation, submit the app identification and secret key below so that drupal can authenticate itself as operating on behalf of this new application. Then you will be able to connect (authorize) an individual Google Drive account to this application.
+This provider module must use a google application to access the Google Drive service. Google will then check which individual users have granted the google application access to their Google Drive. The application must first be created at google. After creation, submit the app identification and secret key below so that drupal can authenticate itself as operating on behalf of this new application. Then you will be able to connect (authorize) an individual Google Drive account to this application.
 
 * Create an API project in the [Google APIs Console](https://code.google.com/apis/console/).
 * Select the __Services__ tab in your API project, and enable the Drive API __and__ Drive SDK.
