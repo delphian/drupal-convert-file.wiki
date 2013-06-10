@@ -29,11 +29,6 @@ Clone the repository into the sites/all/modules/custom directory:
 
 *  `git clone --recursive git://github.com/delphian/drupal-convert-file.git`
 
-Download the [Google PHP SDK] (https://code.google.com/p/google-api-php-client/) library into sites/all/libraries directory:
-
-1. `curl "http://google-api-php-client.googlecode.com/files/google-api-php-client-0.6.2.tar.gz" -O`
-2. `tar -xvf google-api-php-client-0.6.2.tar.gz`
-
 Enable modules:
 
 1. `drush en convertfile cf_googledrive cf_convertfile cf_imagemagick -y`
