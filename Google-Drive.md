@@ -19,7 +19,8 @@ This provider module must use a google application to access the Google Drive se
 * In the _Client ID Settings_ section, do the following:
   * Select __Web application__ for the __Application type__.
   * Click the __more options__ link next to the heading, __Your site or hostname__
-  * Enter the drupal recommended value in the __Authorized Redirect URIs__ field. This must be a valid top level domain. Leave the javascript field empty. ![api](https://www.diigo.com/item/p/pqdbbaazbpqsespcszbaordqcr/face92433947cc63b1a525cb1193e5e4)
+  * Enter the drupal recommended value in the __Authorized Redirect URIs__ field. This must be a valid top level domain. Leave the javascript field empty. 
+  * ![api](https://www.diigo.com/item/p/pqdbbaazbpqsespcszbaordqcr/face92433947cc63b1a525cb1193e5e4)
   * Click __Create Client ID__.
 * In the __API Access__ page, locate the section __Client ID for Web applications__ and note the __Client ID__ value.
 
