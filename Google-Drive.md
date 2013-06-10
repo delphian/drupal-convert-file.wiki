@@ -13,7 +13,7 @@ This provider module must use a google application to access the Google Drive se
 
 * Create an API project in the [Google APIs Console](https://code.google.com/apis/console/).
 * Select the __Services__ tab in your API project, and enable the Drive API __and__ Drive SDK.
-![https://www.diigo.com/item/p/pqdbbaazbpqsescaqzbaordqad/c66b61fc29029a689bfc1aea4d5e02e5]
+!(https://www.diigo.com/item/p/pqdbbaazbpqsescaqzbaordqad/c66b61fc29029a689bfc1aea4d5e02e5)
 * Select the __API Access__ tab in your API project, and click __Create an OAuth 2.0 client ID__.
 * In the __Branding Information__ section, provide a name for your application (e.g. "Drupal Convert File Google Drive Provider"), and click __Next__. Providing a product logo is optional.
 * In the _Client ID Settings_ section, do the following:
