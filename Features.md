@@ -32,6 +32,8 @@ While editing the reaction rule "CF Google Drive convert to PDF"
 
 ![File conversion is based on rules](https://www.diigo.com/item/p/pqdbbaazbpqodecaezbaoeqacc/b76537c4a24da398d7ccb6af4524a488)
 
+#### Programmatic file conversion ####
+
 Code may also provide file conversion by calling the following function `convertfile_convert_file()`, though rules still provide the ultimate functionality.
 
 ```php
@@ -39,6 +41,9 @@ Code may also provide file conversion by calling the following function `convert
  * Programmatic wrapper for convertfile_validate_conversion().
  *
  * Call this function directly to perform a programmatically based conversion.
+ * Rules, and even most programmatic functions, expect file conversion to be
+ * initiated by an upload to a file field that has an instance configuration,
+ * therefore this configuration must be mocked up if it does not really exist.
  *
  * @param int|stdClass $file
  *   The FID or file object to convert. This object may be modified.
@@ -46,33 +51,14 @@ Code may also provide file conversion by calling the following function `convert
  *   The machine name of the provider.
  * @param string $format
  *   The machine name of the format to convert to.
+ * @param array $specific
+ *   The exact construction of options is dependent on the provider.
  *
  * @return bool
  *   TRUE on successful conversion, FALSE otherwise. See watchdog for error
  *   details.
  */
-function convertfile_convert_file($file, $provider, $format, $extensions = NULL) {
-  $report = FALSE;
-
-  $file = (is_object($file)) ? $file : file_load($file);
-  if ($file) {
-    $instance = array(
-      'widget' => array(
-        'settings' => array(
-          'convertfile_provider' => $provider,
-          'convertfile_format' => $format,
-          'convertfile_extensions' => $extensions,
-        ),
-      ),
-    );
-    $result = convertfile_validate_conversion($file, $instance);
-    if (is_array($result) && empty($result)) {
-      $report = TRUE;
-    }
-  }
-
-  return $report;
-}
+function convertfile_convert_file($file, $provider, $format, $extensions = NULL, $specific = NULL)
 ```
 
 #### File conversion done inside validators ####
