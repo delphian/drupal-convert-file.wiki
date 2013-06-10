@@ -1,5 +1,7 @@
 ### Installation ###
 
+###### Create google application required by `Google Drive` provider ######
+
 This provider module must use a google application to access the Google Drive service. Google will then check which individual users have granted the google application access to their Google Drive. The application must first be created at google. After creation, submit the app identification and secret key below so that drupal can authenticate itself as operating on behalf of this new application. Then you will be able to connect (authorize) an individual Google Drive account to this application.
 
 * Create an API project in the [Google APIs Console](https://code.google.com/apis/console/).
@@ -13,12 +15,14 @@ This provider module must use a google application to access the Google Drive se
   * Click __Create Client ID__.
 * In the __API Access__ page, locate the section __Client ID for Web applications__ and note the __Client ID__ value.
 
+###### Update drupal settings ######
+
 Navigate to the Google Drive provider settings page on drupal at /admin/config/convertfile/settings/provider/googledrive
 
 * Enter the Client ID and Client Secret in their respective fields.
 * Click __Update__
 
-Grant access of a personal Google Drive account to the new application.
+###### Grant access of a personal Google Drive account to the new application ######
 
 * Click __Connect Google Drive__ button.
 * If a __Select an account__ page appears then select which account to 
