@@ -48,10 +48,10 @@ Create a new file field on content and assign `Convert File` widget:
 
 1. Visit /admin/structure/types/manage/page/fields
 2. Add new field: `test file`, Field type: `file`, Widget: `Convert File`, Click Save.
-3. Click <b>Save field settings</b> on next page.
-4. Near the middle of <b>Basic Page Settings</b>:
-5. Add the `pdf` format to <b>Allowed file extensions</b>.
-6. At the bottom of <b>Basic Page Settings</b>:
-7. select `Google Drive` from the <b>Convert using provider</b> dropdown.
-8. Select `.pdf (application/pdf)` from __Convert to format__ dropdown.
-9. Click __Save settings__.
+3. Click __Save field settings__ on next page.
+4. Near the middle of __Basic Page Settings__:
+  1. Add the `pdf` format to __Allowed file extensions__.
+5. At the bottom of __Basic Page Settings__:
+  1. select `Google Drive` from the __Convert using provider__ dropdown.
+  2. Select `.pdf (application/pdf)` from __Convert to format__ dropdown.
+  3. Click __Save settings__.
