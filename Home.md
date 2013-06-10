@@ -15,3 +15,9 @@ Please submit all questions or issues to the [Issue Queue](issues/new).
 * [Convert File](wiki/Convert-File) _.gz_
 * [Google Drive](wiki/Google-Drive) _.docx .odt .pdf .txt_
 * [ImageMagick](wiki/ImageMagick) _.jpg .png .pdf_
+
+#### Requirements ####
+
+* Rules
+* Entity tokens
+* Entity API
