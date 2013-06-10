@@ -8,6 +8,7 @@ Please submit all questions or issues to the [Issue Queue](issues/new).
 * [Automatic conversion of uploaded files](wiki/Features#automatic-conversion-of-uploaded-files)
 * [Custom field formatters](wiki/Features#field-formatters)
 * [File conversion based on rules](wiki/Features#file-conversion-is-based-on-rules)
+* [Programmatic file conversion](wiki/Features#programmatic-file-conversion)
 * [File conversion done inside validators](wiki/Features#file-conversion-done-inside-validators)
 
 #### Default Providers ####
