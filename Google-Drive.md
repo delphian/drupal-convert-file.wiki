@@ -1,5 +1,12 @@
 ### Installation ###
 
+###### Download Google PHP SDK ######
+
+Download the [Google PHP SDK] (https://code.google.com/p/google-api-php-client/) library into sites/all/libraries directory:
+
+1. `curl "http://google-api-php-client.googlecode.com/files/google-api-php-client-0.6.2.tar.gz" -O`
+2. `tar -xvf google-api-php-client-0.6.2.tar.gz`
+
 ###### Create google application required by `Google Drive` provider ######
 
 This provider module must use a google application to access the Google Drive service. Google will then check which individual users have granted the google application access to their Google Drive. The application must first be created at google. After creation, submit the app identification and secret key below so that drupal can authenticate itself as operating on behalf of this new application. Then you will be able to connect (authorize) an individual Google Drive account to this application.
