@@ -22,6 +22,7 @@ This provider module must use a google application to access the Google Drive se
   * Enter the drupal recommended value in the __Authorized Redirect URIs__ field. This must be a valid top level domain. Leave the javascript field empty.
   * Click __Create Client ID__.
 * In the __API Access__ page, locate the section __Client ID for Web applications__ and note the __Client ID__ and __Client secret__ values.
+![api](https://www.diigo.com/item/p/pqdbbaazbpqsoabbczbaordqob/7fb9080e753dea06e5f43a204706886c)
 
 ###### Update drupal settings ######
 
