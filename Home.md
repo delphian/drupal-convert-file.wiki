@@ -35,7 +35,8 @@ Enable modules:
 
 Configure providers:
 
-* [Configure Google Drive](https://github.com/delphian/drupal-convert-file/wiki/Google-Drive)
+* [Configure Google Drive](wiki/Google-Drive)
+* [Configure ImageMagick](wiki/ImageMagick)
 
 Create a new file field on content and assign `Convert File` widget:
 
