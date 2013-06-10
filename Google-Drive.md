@@ -30,6 +30,7 @@ Navigate to the Google Drive provider settings page on drupal at /admin/config/c
 
 * Enter the Client ID and Client Secret in their respective fields.
 * Click __Update__.
+![api](https://www.diigo.com/item/p/pqdbbaazbpqsoaoeqzbaordqqr/3d646b03ee5c748572d4485010de86ae)
 
 ###### Grant access of a personal Google Drive account to the new application ######
 
