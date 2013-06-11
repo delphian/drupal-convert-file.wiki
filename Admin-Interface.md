@@ -10,6 +10,10 @@ The Drupal Convert File administrative interface contains five tabs:
 
 ![Drupal Convert File admin settings](https://www.diigo.com/item/p/pqdbbaazbprapaaoezbaosdobe/8b18cfb646f9e024bbf17ba2dbf54091)
 
+###### Enable help ######
+
+* Module File will try to offer helpful tips and navigable links at the top of various pages. These can be turned off by disabling this checkbox.
+
 ###### Private download of backup files ######
 
 * Drupal normally determines the access permissions of a file based on the content it is associated with. When backup files are made they are not attached to any content, this will present a problem when the backup file is located in a private file system. Because no content is associated with the file Drupal will be unable to determine which user's have access to the backup file, and access will be denied to all. This behavior can be altered by checking the `Private download` checkbox. When this is checked Convert File module will inform Drupal if the current user has access to the backup or not. Access is granted if the current user's id matches the user id associated with the file, if the user is the admin user, or if the user has been granted the `download private backup files` permission.
