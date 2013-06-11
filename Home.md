@@ -18,7 +18,7 @@ A Drupal 7 module to automatically or manually convert existing or newly uploade
 
 1.  Clone repository into sites/all/modules/custom/ `git clone --recursive git://github.com/delphian/drupal-convert-file.git`.
 2. Enable modules `drush en convertfile cf_googledrive cf_convertfile cf_imagemagick -y`.
-3. Configure providers [Configure Google Drive](wiki/Google-Drive), [Configure ImageMagick](wiki/ImageMagick).
+3. Configure providers [Google Drive](wiki/Google-Drive) or [ImageMagick](wiki/ImageMagick).
 4. [Assign Convert File widget to file field](wiki/Assign-Convert-File-Widget-to-File-Field).
 
 #### Reference ####
