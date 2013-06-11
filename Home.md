@@ -28,16 +28,10 @@ Please submit all questions or issues to the [Issue Queue](issues/new).
 
 Clone the repository into the sites/all/modules/custom directory:
 
-*  `git clone --recursive git://github.com/delphian/drupal-convert-file.git`
-
-Enable modules:
-
-1. `drush en convertfile cf_googledrive cf_convertfile cf_imagemagick -y`
-
-Configure providers:
-
-* [Configure Google Drive](wiki/Google-Drive)
-* [Configure ImageMagick](wiki/ImageMagick)
+1.  Clone repository into sites/all/modules/custom/ `git clone --recursive git://github.com/delphian/drupal-convert-file.git`.
+2. Enable modules `drush en convertfile cf_googledrive cf_convertfile cf_imagemagick -y`.
+3. Configure providers [Configure Google Drive](wiki/Google-Drive), [Configure ImageMagick](wiki/ImageMagick).
+4. Assign Convert File widget to file field.
 
 Create a new file field on content and assign `Convert File` widget:
 
