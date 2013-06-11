@@ -1,5 +1,7 @@
 A Drupal 7 module to automatically or manually convert existing or newly uploaded files into different formats. Conversion is done with a plugin system; "providers" each contribute various "formats" to which a file may be converted. The core module comes with providers: Google Drive, and ImageMagick.
 
+Read more about the [Admin Interface](wiki/Admin-Interface).
+
 Please submit all questions or issues to the [Issue Queue](issues/new).
 
 #### [Features](wiki/Features) ####
