@@ -19,9 +19,8 @@ Please submit all questions or issues to the [Issue Queue](issues/new).
 
 #### Requirements ####
 
-* Rules
-* Entity tokens
-* Entity API
+* Drupal modules: Rules, Entity tokens, Entity API
+* cURL PHP extension
 
 #### Installation ####
 
