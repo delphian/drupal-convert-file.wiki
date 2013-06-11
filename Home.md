@@ -21,7 +21,7 @@ __Drupal Convert File__ is a Drupal 7 module to automatically or manually conver
 3. Configure providers [Google Drive](wiki/Google-Drive) or [ImageMagick](wiki/ImageMagick).
 4. [Assign Convert File widget to file field](wiki/Assign-Convert-File-Widget-to-File-Field).
 
-#### Reference ####
+#### Documentation ####
 
 * [Admin Interface](wiki/Admin-Interface)
 * [Developer Guide](wiki/Developer-Guide).
