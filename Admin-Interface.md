@@ -16,7 +16,7 @@ The Drupal Convert File administrative interface contains five tabs:
 
 ###### Inline convert ######
 
-Any managed file element, regardless of its field instance configuration, can have small convert selection drop downs and button directly underneath. This inline form is made to facilitate the conversion of existing files on an individual basis. The inline form will only be available if this option is checked. Additionally, a user must have the `convertfile use inline conversion` permission to see the form.
+* Any managed file element, regardless of its field instance configuration, can have small convert selection drop downs and button directly underneath. This inline form is made to facilitate the conversion of existing files on an individual basis. The inline form will only be available if this option is checked. Additionally, a user must have the `convertfile use inline conversion` permission to see the form.
 
 ###### Private download of backup files ######
 
