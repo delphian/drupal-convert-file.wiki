@@ -10,9 +10,13 @@ The Drupal Convert File administrative interface contains five tabs:
 
 ![Drupal Convert File admin settings](https://www.diigo.com/item/p/pqdbbaazbprapaaoezbaosdobe/8b18cfb646f9e024bbf17ba2dbf54091)
 
-###### Enable help ######
+###### Help text ######
 
 * Module File will try to offer helpful tips and navigable links at the top of various pages. These can be turned off by disabling this checkbox.
+
+###### Inline convert ######
+
+Any managed file element, regardless of its field instance configuration, can have small convert selection drop downs and button directly underneath. This inline form is made to facilitate the conversion of existing files on an individual basis. The inline form will only be available if this option is checked. Additionally, a user must have the `convertfile use inline conversion` permission to see the form.
 
 ###### Private download of backup files ######
 
