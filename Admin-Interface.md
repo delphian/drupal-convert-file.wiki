@@ -1,6 +1,6 @@
 The Drupal Convert File administrative interface contains five tabs:
 
-* [Settings](wiki/Admin-Settings-Tab)
+* [Settings](/wiki/Admin-Settings-Tab)
 * Rules
 * Convert
 * Logs
