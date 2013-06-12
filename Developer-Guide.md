@@ -6,11 +6,19 @@
 
 Convert File provides 3 events (React on event)
 
-* File conversion has been requested.
-* File conversion has succeeded.
-* File conversion has failed.
+* `File conversion has been requested`.
+* `File conversion has succeeded`.
+* `File conversion has failed`.
 
 All 3 events provide two variables, a file object and the field instance configuration that the file is associated with. In cases that no such association exists, a simulated field instance configuration will be provided.
+
+###### Conditions ######
+
+![rules conditions](https://www.diigo.com/item/p/pqdbbaazbprcaopqqzbapaarcq/3566cb649633856e9cfa9c1070ccc85f)
+
+* `Conversion provider`. The provider that has been requested.
+* `Conversion format`. The destination format that has been requested.
+* `Original format`. The original file extension before any formatting has been done.
 
 ### Development with hooks and rules ###
 
