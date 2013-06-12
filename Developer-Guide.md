@@ -22,7 +22,7 @@ All 3 events provide two variables, a file object and the field instance configu
 
 ###### Actions ######
 
-* After a successful conversion to PDF by any provider a confirmation message will be displayed:
+After a successful conversion to PDF by any provider a confirmation message will be displayed:
 
 ![rules actions](https://www.diigo.com/item/p/pqdbbaazbprcaprcrzbapaarse/b27ae46a2c9cf7a75f633560e322d4be)
 
