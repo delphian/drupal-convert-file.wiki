@@ -1,4 +1,4 @@
-### Development with rules ###
+### Rules ###
 
 ###### Events ######
 
@@ -32,7 +32,7 @@ Several providers are bundled with the Convert File module. Following is an exam
 
 ![rules actions](https://www.diigo.com/item/p/pqdbbaazbprcaspepzbapaassp/0f078d56e97d0aa1877c64d1d9229ac5)
 
-### Development with hooks and rules ###
+### Hooks & Rules ###
 
 A hook is provided for third party modules to declare themselves as a
 provider for file conversions: `hook_convertfile_info()`.
@@ -182,7 +182,7 @@ function cf_convertfile_default_rules_configuration() {
 }
 ```
 
-### Development with custom Form API element type ###
+### Form API Element ###
 
 Convert file can be initiated while using the Form API by specifying the
 custom element type `convertfile_file`
