@@ -20,6 +20,10 @@ All 3 events provide two variables, a file object and the field instance configu
 * `Conversion format`. The destination format that has been requested.
 * `Original format`. The original file extension before any formatting has been done.
 
+###### Actions ######
+
+![rules actions](https://www.diigo.com/item/p/pqdbbaazbprcaprcrzbapaarse/b27ae46a2c9cf7a75f633560e322d4be)
+
 ### Development with hooks and rules ###
 
 A hook is provided for third party modules to declare themselves as a
