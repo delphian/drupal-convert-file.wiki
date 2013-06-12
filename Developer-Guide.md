@@ -26,6 +26,12 @@ After a successful conversion to PDF by any provider a confirmation message will
 
 ![rules actions](https://www.diigo.com/item/p/pqdbbaazbprcaprcrzbapaarse/b27ae46a2c9cf7a75f633560e322d4be)
 
+All rules actions that do file conversion are provided by sub modules. These modules, called providers, are not enabled automatically. If no file conversion actions are appear in the available selection it may be that the provider modules are not enabled.
+
+Several providers are bundled with the Convert File module. Following is an example selection of reaction rules that these will provide:
+
+![rules actions](https://www.diigo.com/item/p/pqdbbaazbprcaspepzbapaassp/0f078d56e97d0aa1877c64d1d9229ac5)
+
 ### Development with hooks and rules ###
 
 A hook is provided for third party modules to declare themselves as a
