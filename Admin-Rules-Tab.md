@@ -6,7 +6,4 @@
 
 * If help text is enabled then a new link will appear above the Rules module workflow page, `Back to Convert File` that will redirect back to convertfile.
 
-###### Events ######
-
-![rules events](https://www.diigo.com/item/p/pqdbbaazbprcadoqszbapaaqeq/6eb6799b896fa37804e32e409ddd128c)
 
