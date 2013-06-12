@@ -1,3 +1,17 @@
+### Development with rules ###
+
+###### Events ######
+
+![rules events](https://www.diigo.com/item/p/pqdbbaazbprcadoqszbapaaqeq/6eb6799b896fa37804e32e409ddd128c)
+
+Convert File provides 3 events (React on event)
+
+* File conversion has been requested.
+* File conversion has succeeded.
+* File conversion has failed.
+
+All 3 events provide two variables, a file object and the field instance configuration that the file is associated with. In cases that no such association exists, a simulated field instance configuration will be provided.
+
 ### Development with hooks and rules ###
 
 A hook is provided for third party modules to declare themselves as a
