@@ -3,14 +3,10 @@ The Drupal Convert File administrative interface contains five tabs:
 ![Five tabs](https://www.diigo.com/item/p/pqdbbaazbpraqoocczbaosebad/32a2eb849251652736e4a4d41452d4ee)
 
 * [Settings](Admin-Settings-Tab)
-* Rules
+* [Rules](Admin-Rules-Tab)
 * Convert
 * Logs
 * Providers
-
-### Rules ###
-
-![Drupal Convert File admin rules](https://www.diigo.com/item/p/pqdbbaazbprapadadzbaosdoca/44589b7f8c952907a200f638b67c9796)
 
 ### Convert ###
 
