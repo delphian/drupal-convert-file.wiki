@@ -6,6 +6,8 @@
 
 Declare a new provider and conversion formats.
 
+Example implementation:
+
 ```php
 /**
  * Implements hook_convertfile_info().
