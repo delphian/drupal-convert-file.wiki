@@ -63,7 +63,7 @@ _Example implementation:_
  *   We return nothing.
  */
 function convertfile_convertfile_pre_convert($file, $instance) {
-  // Only for newly uploaded files
+  // Only for newly uploaded files via the 'upload' button.
   if (!isset($file->fid)) {
     $to_format = $instance['widget']['settings']['convertfile_ajax']['convertfile_format'];
     if ($to_format == 'pdf') {
