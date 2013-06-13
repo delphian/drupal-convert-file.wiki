@@ -1,5 +1,5 @@
-* [Hooks](wiki/Developer-Hooks)
-* [Rules](wiki/Developer-Rules)
+* [Hooks](/wiki/Developer-Hooks)
+* [Rules](/wiki/Developer-Rules)
 
 ### Rules ###
 
