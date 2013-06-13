@@ -43,17 +43,37 @@ function cf_imagemagick_convertfile_info() {
 
 ### hook_convertfile_pre_convert() ###
 
-```
-@param stdObject $file
-@param array $instance
-@return void
-```
+Perform operations on the file before it is converted. As $file is an object it will retain any changes made to it.
 
 _Example implementation:_
 ```php
+/**
+ * Implements hook_convertfile_pre_convert().
+ *
+ * For some strange undisclosed reason abort any conversion to pdf documents
+ * before it happens.
+ *
+ * @param stdObject $file
+ *   The file object on which to operate. We will be altering this value. Pass
+ *   by reference operator is not required for objects.
+ * @param array $instance
+ *   The file field configuration instance associated with this file.
+ *
+ * @return void
+ *   We return nothing.
+ */
+function convertfile_convertfile_pre_convert($file, $instance) {
+  // Only for newly uploaded files
+  if (!isset($file->fid)) {
+    $to_format = $instance['widget']['settings']['convertfile_ajax']['convertfile_format'];
+    if ($to_format == 'pdf') {
+      // Set an error message. The existance of an error message will bypass
+      // any conversion.
+      $file->convertfile['error'][] = "Conversion to PDF not allowed!".
+    }
+  }
+}
 ```
-
-Perform operations on the file before it is converted. As $file is an object it will retain any changes made to it.
 
 ### hook_convertfile_post_convert() ###
 
