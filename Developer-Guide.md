@@ -1,4 +1,5 @@
 * [Developing with Hooks](Developer-Hooks)
+  * [hook_convertfile_info()](Developer-Hooks#hook_convertfile_info)
 * [Developing with Rules](Developer-Rules)
 
 ### Form API Element ###
