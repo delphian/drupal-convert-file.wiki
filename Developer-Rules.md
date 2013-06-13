@@ -29,3 +29,7 @@ All rules actions that do file conversion are provided by sub modules. These mod
 Several providers are bundled with the Convert File module. Following is an example selection of reaction rules that these will provide:
 
 ![rules actions](https://www.diigo.com/item/p/pqdbbaazbprcaspepzbapaassp/0f078d56e97d0aa1877c64d1d9229ac5)
+
+### Chaining Actions ###
+
+All actions should be written so that they may be chained back to back. This allows conversion across providers. As an example an uploaded .docx could be converted to .pdf by the Google Drive provider, then handed off to ImageMagick to convert the .pdf into a .png. The user experience is simply to have their uploaded .docx automatically converted into a .png file.
