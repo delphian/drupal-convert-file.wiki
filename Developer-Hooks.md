@@ -69,7 +69,7 @@ function convertfile_convertfile_pre_convert($file, $instance) {
     if ($to_format == 'pdf') {
       // Set an error message. The existance of an error message will bypass
       // any conversion. Error messages will also trip form validation.
-      $file->convertfile['error'] = "Conversion to PDF not allowed!".
+      $file->convertfile['error'] = "Conversion to PDF not allowed!";
     }
   }
 }
@@ -77,10 +77,42 @@ function convertfile_convertfile_pre_convert($file, $instance) {
 
 ### hook_convertfile_post_convert() ###
 
-```
-@param stdObject $file
-@param array $instance
-@return void
-```
+```php
+/**
+ * Implements hook_convertfile_post_convert().
+ *
+ * I always want to gzip files that have been converted to pdf precisely
+ * because it makes absolutely no sense to do so.
+ *
+ * @param stdObject $file
+ *   The file object on which to operate. We will be altering this value. Pass
+ *   by reference operator is not required for objects.
+ * @param array $instance
+ *   The file field configuration instance associated with this file.
+ *
+ * @return void
+ *   We return nothing.
+ */
+function convertfile_convertfile_post_convert($file, $instance) {
+  $success = FALSE;
+  $to_format = $instance['widget']['settings']['convertfile_ajax']['convertfile_format'];
 
-Perform operations on the file after it is converted. As $file is an object it will retain any changes made to it.
+  if ($to_format == 'pdf') {
+    if (($contents = file_get_contents($file->uri)) !== FALSE) {
+      if ($fp = gzopen($file->uri, 'w9')) {
+        if (gzwrite($fp, $contents)) {
+          $file->filename = $file->filename . '.gz';
+          $file->filesize = filesize($file->uri);
+          $file->filemime = file_get_mimetype($file->filename);
+          $file->destination = $file->destination . '.gz';
+          $success = TRUE;
+        }
+        gzclose($fp);
+      }
+    }
+    if (!$success) {
+      $file->convertfile['error'] = "Can't gzip file!";
+    }
+  }
+}
+```
