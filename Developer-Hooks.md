@@ -43,4 +43,16 @@ function cf_imagemagick_convertfile_info() {
 
 ### hook_convertfile_pre_convert() ###
 
+@param stdObject $file
+@param array $instance
+@return void
+
+Perform operations on the file before it is converted. As $file is an object it will retain any changes made to it.
+
 ### hook_convertfile_post_convert() ###
+
+@param stdObject $file
+@param array $instance
+@return void
+
+Perform operations on the file after it is converted. As $file is an object it will retain any changes made to it.
