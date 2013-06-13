@@ -77,6 +77,7 @@ function convertfile_convertfile_pre_convert($file, $instance) {
 
 ### hook_convertfile_post_convert() ###
 
+_Example implementation:_
 ```php
 /**
  * Implements hook_convertfile_post_convert().
