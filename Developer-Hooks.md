@@ -1,4 +1,5 @@
 * hook_convertfile_info()
+* hook_convertfile_info_alter()
 * hook_convertfile_pre_convert()
 * hook_convertfile_post_convert()
 
@@ -38,6 +39,27 @@ function cf_imagemagick_convertfile_info() {
       ),
     ),
   );
+}
+```
+
+### hook_convertfile_info_alter() ###
+
+Alter any registered providers.
+
+_Example implementation:_
+```php
+/**
+ * Implements hook_convertfile_info_alter()
+ *
+ * Disable ImageMagick's ability to provide the format option of .png
+ *
+ * @param array $info
+ *   The current provider registry. This value will be altered.
+ */
+function convertfile_convertfile_info_alter(&$info) {
+  if (isset($info['imagemagick']['types']['png'])) {
+    unset($info['imagemagick']['types']['png']);
+  }
 }
 ```
 
