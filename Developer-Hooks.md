@@ -43,7 +43,7 @@ function cf_imagemagick_convertfile_info() {
 
 ### hook_convertfile_pre_convert() ###
 
-Perform operations on the file before it is converted. As $file is an object it will retain any changes made to it.
+Perform operations on the file before it is converted. As $file is an object it will retain any changes made to it. The pending conversion itself may be aborted by setting $file->convertfile['error'] to any value (an error message is suggested).
 
 _Example implementation:_
 ```php
