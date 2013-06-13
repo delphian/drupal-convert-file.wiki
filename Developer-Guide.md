@@ -6,7 +6,7 @@
   * [Events](Developer-Rules#events)
   * [Conditions](Developer-Rules#conditions)
   * [Actions](Developer-Rules#actions)
-  * [Chaining Actions](Developer-Rules#chaining)
+  * [Chaining Actions](Developer-Rules#chaining-actions)
 
 ### Form API Element ###
 
