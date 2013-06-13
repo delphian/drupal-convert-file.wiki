@@ -49,6 +49,10 @@ function cf_imagemagick_convertfile_info() {
 @return void
 ```
 
+_Example implementation:_
+```php
+```
+
 Perform operations on the file before it is converted. As $file is an object it will retain any changes made to it.
 
 ### hook_convertfile_post_convert() ###
