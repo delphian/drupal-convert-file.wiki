@@ -69,7 +69,7 @@ function convertfile_convertfile_pre_convert($file, $instance) {
     if ($to_format == 'pdf') {
       // Set an error message. The existance of an error message will bypass
       // any conversion. Error messages will also trip form validation.
-      $file->convertfile['error'][] = "Conversion to PDF not allowed!".
+      $file->convertfile['error'] = "Conversion to PDF not allowed!".
     }
   }
 }
