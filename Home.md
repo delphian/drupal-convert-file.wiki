@@ -2,12 +2,12 @@ __Drupal Convert File__ is a Drupal 7 module to automatically or manually conver
 
 #### Features ####
 
-* [Inline conversion of existing files](wiki/Features#inline-conversion-of-existing-files)
-* [Automatic conversion of uploaded files](wiki/Features#automatic-conversion-of-uploaded-files)
-* [Custom field formatters](wiki/Features#field-formatters)
-* [File conversion based on rules](wiki/Features#file-conversion-is-based-on-rules)
-* [Programmatic file conversion](wiki/Features#programmatic-file-conversion)
-* [File conversion done inside validators](wiki/Features#file-conversion-done-inside-validators)
+* [Inline conversion of existing files](wiki/Features#inline-conversion-of-existing-files).
+* [Automatic conversion of uploaded files](wiki/Features#automatic-conversion-of-uploaded-files).
+* [Custom field formatters](wiki/Features#field-formatters).
+* [File conversion based on rules](wiki/Features#file-conversion-is-based-on-rules).
+* [Programmatic file conversion](wiki/Features#programmatic-file-conversion).
+* [File conversion done inside validators](wiki/Features#file-conversion-done-inside-validators).
 
 #### Requirements ####
 
@@ -23,7 +23,7 @@ __Drupal Convert File__ is a Drupal 7 module to automatically or manually conver
 
 #### Documentation & Help ####
 
-* [Admin Interface](wiki/Admin-Interface)
+* [Admin Interface](wiki/Admin-Interface).
 * [Developer Guide](wiki/Developer-Guide).
 * [Issue Queue](issues/new).
 * Providers
