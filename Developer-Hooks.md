@@ -8,6 +8,7 @@ Declare a new provider and conversion formats. Provider and associated formats w
 
 Example implementation uses a callback for documentation only. The actual imagemagick `hook_convertfile_info()` makes use of rules and therefore does not specify a callback function.
 
+_Example implementation:_
 ```php
 /**
  * Implements hook_convertfile_info().
