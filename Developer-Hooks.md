@@ -77,7 +77,7 @@ function convertfile_convertfile_pre_convert($file, $instance) {
 
 ### hook_convertfile_post_convert() ###
 
-Operate on a file object (and its disk image) after a conversion has been performed. Do not save the file object, the calling function will do so. If `$file-convertfile['error']` is set then the file conversion failed, otherwise it succeeded.
+Operate on a file object (and its disk image) after a conversion has been performed. Do not save the file object, the calling function will do so. If `$file-convertfile['error']` is set then the previously attempted file conversion failed, otherwise it succeeded.
 
 _Example implementation:_
 ```php
