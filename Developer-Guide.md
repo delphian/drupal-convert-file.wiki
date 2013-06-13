@@ -3,6 +3,9 @@
   * [hook_convertfile_pre_convert()](Developer-Hooks#hook_convertfile_pre_convert)
   * [hook_convertfile_post_convert()](Developer-Hooks#hook_convertfile_post_convert)
 * [Developing with Rules](Developer-Rules)
+  * [Events](Developer-Rules#events)
+  * []()
+  * []()
 
 ### Form API Element ###
 
