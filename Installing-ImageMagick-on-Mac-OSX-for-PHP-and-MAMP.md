@@ -25,6 +25,12 @@ PHP will use ImageMagick through the extension imagick.so
 > If you receive the error: `php_imagick.h:40:10: fatal error: 'php.h' file not found`
 > then please reference: [MAMP doesn’t ship with a bunch of the PHP sources](http://stackoverflow.com/questions/10717752/having-problems-while-try-to-install-oauth-with-pecl-in-mamp-on-mac-os-lion#11175197)
 
+> If autoconf is missing: `Cannot find autoconf. Please check your autoconf installation and the
+$PHP_AUTOCONF environment variable ...`
+> then check for autoconf in /usr/bin or /usr/local/bin.
+> If not present install autoconf : `brew install autoconf`
+> Set $PHP_AUTOCONF variable: `export PHP_AUTOCONF=/usr/local/bin/autoconf`
+
 ###### Configure PHP to use imagick.so extension ######
 Add this line into your php.ini file 
 
